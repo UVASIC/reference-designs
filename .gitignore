@@ -1,0 +1,13 @@
+*.bak
+*.qsf
+*.qpf
+*.qws
+*.rpt
+db/
+incremental_db/
+output_files/
+programmable_alu/simulation/*
+!programmable_alu/simulation/modelsim/
+programmable_alu/simulation/modelsim/*
+!programmable_alu/simulation/modelsim/testbench.sv
+!programmable_alu/simulation/modelsim/testbench.do
