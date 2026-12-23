@@ -1,3 +1,0 @@
-package std_param;
-	parameter int WIDTH = 16;
-endpackage : std_param
