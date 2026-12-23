@@ -6,7 +6,7 @@
 db/
 incremental_db/
 output_files/
-simulation/
+simulation/*
 #!simulation/modelsim/
 #simulation/modelsim/*
 #!simulation/modelsim/testbench.sv
