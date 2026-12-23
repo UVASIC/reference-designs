@@ -1,0 +1,11 @@
+*.bak
+*.qsf
+*.qpf
+*.qws
+*.rpt
+db/
+incremental_db/
+output_files/
+simulation/
+!simulation/modelsim/testbench.sv
+!simulation/modelsim/testbench.do
